@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    --primary: 210 90% 48%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 210 90% 42%;
+    --primary-glow: 210 90% 65%;
+
+    --secondary: 165 70% 45%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 165 70% 38%;
+
+    --success: 145 75% 42%;
+    --success-foreground: 0 0% 100%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 15% 50%;
+
+    --accent: 210 100% 96%;
+    --accent-foreground: 210 90% 48%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 20% 88%;
+    --input: 215 20% 92%;
+    --ring: 210 90% 48%;
+
+    --radius: 0.75rem;
+
+    --gradient-hero: linear-gradient(135deg, hsl(210 90% 48%), hsl(165 70% 45%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(210 20% 98%));
+    --shadow-card: 0 2px 8px hsl(210 20% 15% / 0.08);
+    --shadow-hover: 0 4px 16px hsl(210 20% 15% / 0.12);
+    --shadow-glow: 0 0 40px hsl(210 90% 65% / 0.3);
+  }
+
+  .dark {
+    --background: 215 30% 8%;
+    --foreground: 210 20% 98%;
+
+    --card: 215 25% 12%;
+    --card-foreground: 210 20% 98%;
+
+    --popover: 215 25% 12%;
+    --popover-foreground: 210 20% 98%;
+
+    --primary: 210 90% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 210 90% 48%;
+    --primary-glow: 210 90% 65%;
+
+    --secondary: 165 70% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 165 70% 42%;
+
+    --success: 145 75% 48%;
+    --success-foreground: 0 0% 100%;
+
+    --muted: 215 25% 16%;
+    --muted-foreground: 215 15% 65%;
+
+    --accent: 210 70% 20%;
+    --accent-foreground: 210 90% 55%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 25% 20%;
+    --input: 215 25% 16%;
+    --ring: 210 90% 55%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(210 90% 55%), hsl(165 70% 50%));
+    --gradient-card: linear-gradient(180deg, hsl(215 25% 12%), hsl(215 30% 8%));
+    --shadow-card: 0 2px 8px hsl(0 0% 0% / 0.4);
+    --shadow-hover: 0 4px 16px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 40px hsl(210 90% 65% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
